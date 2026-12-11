@@ -1,0 +1,6 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    { "source": "/(data|galaxy).json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] }
+  ]
+}

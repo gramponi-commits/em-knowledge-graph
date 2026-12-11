@@ -1,0 +1,632 @@
+{
+ "0": {
+  "label": "Major trauma & transfusion",
+  "papers": 848,
+  "top_words": [
+   "trauma",
+   "injuries",
+   "injury",
+   "trauma patients",
+   "transfusion",
+   "injury severity",
+   "iss",
+   "injured"
+  ]
+ },
+ "1": {
+  "label": "Resuscitation evidence reviews",
+  "papers": 402,
+  "top_words": [
+   "resuscitation",
+   "systematic review",
+   "ventilation",
+   "systematic",
+   "studies",
+   "review",
+   "arrest",
+   "cardiac arrest"
+  ]
+ },
+ "2": {
+  "label": "Chest pain & myocardial infarction",
+  "papers": 701,
+  "top_words": [
+   "coronary",
+   "myocardial",
+   "myocardial infarction",
+   "infarction",
+   "chest pain",
+   "st",
+   "chest",
+   "pain"
+  ]
+ },
+ "3": {
+  "label": "Opioid use disorder & overdose",
+  "papers": 470,
+  "top_words": [
+   "opioid",
+   "use disorder",
+   "opioid use",
+   "disorder",
+   "buprenorphine",
+   "naloxone",
+   "overdose",
+   "use"
+  ]
+ },
+ "4": {
+  "label": "Machine-learning prediction",
+  "papers": 555,
+  "top_words": [
+   "machine",
+   "prediction",
+   "machine learning",
+   "learning",
+   "model",
+   "auc",
+   "curve",
+   "predictive"
+  ]
+ },
+ "5": {
+  "label": "Residency & education",
+  "papers": 1016,
+  "top_words": [
+   "em",
+   "residents",
+   "residency",
+   "emergency medicine",
+   "medicine",
+   "resident",
+   "education",
+   "training"
+  ]
+ },
+ "6": {
+  "label": "Stroke & pulmonary embolism",
+  "papers": 532,
+  "top_words": [
+   "stroke",
+   "embolism",
+   "pulmonary embolism",
+   "pulmonary",
+   "pe",
+   "ischemic",
+   "ischemic stroke",
+   "acute ischemic"
+  ]
+ },
+ "7": {
+  "label": "Post-arrest care & the brain",
+  "papers": 639,
+  "top_words": [
+   "arrest",
+   "cardiac arrest",
+   "cardiac",
+   "ventricular",
+   "brain",
+   "neurological",
+   "temperature",
+   "post"
+  ]
+ },
+ "8": {
+  "label": "COVID-19: the patients",
+  "papers": 692,
+  "top_words": [
+   "covid",
+   "covid 19",
+   "19",
+   "sars",
+   "cov",
+   "sars cov",
+   "patients covid",
+   "coronavirus"
+  ]
+ },
+ "9": {
+  "label": "Heart failure & aortic dissection",
+  "papers": 436,
+  "top_words": [
+   "heart failure",
+   "heart",
+   "failure",
+   "aortic",
+   "acute heart",
+   "dissection",
+   "aortic dissection",
+   "ahf"
+  ]
+ },
+ "10": {
+  "label": "“Just the facts” series",
+  "papers": 141,
+  "top_words": [
+   "just",
+   "just facts",
+   "facts",
+   "department just",
+   "facts diagnosis",
+   "management",
+   "facts management",
+   "diagnosis management"
+  ]
+ },
+ "11": {
+  "label": "Staff surveys & workplace violence",
+  "papers": 624,
+  "top_words": [
+   "survey",
+   "violence",
+   "sectional",
+   "cross sectional",
+   "cross",
+   "staff",
+   "departments",
+   "emergency departments"
+  ]
+ },
+ "12": {
+  "label": "Bystander CPR & AEDs",
+  "papers": 711,
+  "top_words": [
+   "arrest",
+   "cardiac arrest",
+   "cardiac",
+   "hospital cardiac",
+   "ohca",
+   "bystander",
+   "cpr",
+   "aed"
+  ]
+ },
+ "13": {
+  "label": "ED visits & utilisation",
+  "papers": 931,
+  "top_words": [
+   "visits",
+   "ed visits",
+   "visit",
+   "utilization",
+   "health",
+   "eds",
+   "department visits",
+   "ed visit"
+  ]
+ },
+ "14": {
+  "label": "Point-of-care ultrasound",
+  "papers": 591,
+  "top_words": [
+   "ultrasound",
+   "point care",
+   "care ultrasound",
+   "point",
+   "pocus",
+   "ultrasound pocus",
+   "diagnosis",
+   "ultrasound diagnosis"
+  ]
+ },
+ "15": {
+  "label": "The specialty itself: policy, gender, publishing",
+  "papers": 495,
+  "top_words": [
+   "medicine",
+   "emergency medicine",
+   "statement",
+   "position statement",
+   "journals",
+   "gender",
+   "position",
+   "academic"
+  ]
+ },
+ "16": {
+  "label": "Clinical image cases",
+  "papers": 670,
+  "top_words": [
+   "pain",
+   "woman",
+   "abdominal",
+   "abdominal pain",
+   "young",
+   "vision",
+   "boy",
+   "swelling"
+  ]
+ },
+ "17": {
+  "label": "Cardiac arrest: CPR & ROSC",
+  "papers": 496,
+  "top_words": [
+   "arrest",
+   "cardiac arrest",
+   "cardiac",
+   "rosc",
+   "resuscitation",
+   "cpr",
+   "hospital cardiac",
+   "cardiopulmonary"
+  ]
+ },
+ "18": {
+  "label": "Journal clubs",
+  "papers": 71,
+  "top_words": [
+   "journal club",
+   "club",
+   "journal",
+   "medicine journal",
+   "annals",
+   "annals emergency",
+   "emergency medicine",
+   "medicine"
+  ]
+ },
+ "19": {
+  "label": "Sepsis & early warning",
+  "papers": 661,
+  "top_words": [
+   "sepsis",
+   "septic",
+   "septic shock",
+   "shock",
+   "mortality",
+   "early warning",
+   "warning",
+   "early"
+  ]
+ },
+ "20": {
+  "label": "Intubation & airway",
+  "papers": 400,
+  "top_words": [
+   "intubation",
+   "airway",
+   "success",
+   "airway management",
+   "laryngoscopy",
+   "endotracheal",
+   "pass",
+   "intubations"
+  ]
+ },
+ "21": {
+  "label": "Consensus & Delphi studies",
+  "papers": 592,
+  "top_words": [
+   "consensus",
+   "delphi",
+   "research",
+   "physicians",
+   "round",
+   "emergency physicians",
+   "expert",
+   "quality"
+  ]
+ },
+ "22": {
+  "label": "Chronic & respiratory disease",
+  "papers": 786,
+  "top_words": [
+   "disease",
+   "children",
+   "chronic",
+   "copd",
+   "chronic obstructive",
+   "pulmonary disease",
+   "obstructive pulmonary",
+   "risk"
+  ]
+ },
+ "23": {
+  "label": "CPR quality & life support",
+  "papers": 551,
+  "top_words": [
+   "resuscitation",
+   "cpr",
+   "compression",
+   "cardiopulmonary resuscitation",
+   "cardiopulmonary",
+   "life support",
+   "life",
+   "chest"
+  ]
+ },
+ "24": {
+  "label": "Case vignettes",
+  "papers": 552,
+  "top_words": [
+   "man",
+   "woman",
+   "pain",
+   "pain man",
+   "elderly",
+   "young man",
+   "dyspnea",
+   "man abdominal"
+  ]
+ },
+ "25": {
+  "label": "ECPR & ECMO",
+  "papers": 370,
+  "top_words": [
+   "ecpr",
+   "extracorporeal",
+   "extracorporeal cardiopulmonary",
+   "ecmo",
+   "membrane oxygenation",
+   "membrane",
+   "extracorporeal membrane",
+   "cardiopulmonary"
+  ]
+ },
+ "26": {
+  "label": "Pain, ketamine & sedation trials",
+  "papers": 558,
+  "top_words": [
+   "pain",
+   "ketamine",
+   "randomized",
+   "sedation",
+   "trial",
+   "analgesia",
+   "controlled",
+   "controlled trial"
+  ]
+ },
+ "27": {
+  "label": "Artificial intelligence & ChatGPT",
+  "papers": 244,
+  "top_words": [
+   "artificial intelligence",
+   "intelligence",
+   "artificial",
+   "ai",
+   "chatgpt",
+   "large language",
+   "language",
+   "intelligence ai"
+  ]
+ },
+ "28": {
+  "label": "Procedures & vascular access",
+  "papers": 519,
+  "top_words": [
+   "blood",
+   "pressure",
+   "blood pressure",
+   "ultrasound",
+   "trauma",
+   "peripheral",
+   "dislocation",
+   "success"
+  ]
+ },
+ "29": {
+  "label": "Disasters & mass casualties",
+  "papers": 407,
+  "top_words": [
+   "disaster",
+   "mass",
+   "casualty",
+   "mass casualty",
+   "disasters",
+   "preparedness",
+   "incidents",
+   "casualty incidents"
+  ]
+ },
+ "30": {
+  "label": "Nerve blocks · atrial fibrillation",
+  "papers": 368,
+  "top_words": [
+   "block",
+   "atrial",
+   "atrial fibrillation",
+   "nerve",
+   "ultrasound guided",
+   "fibrillation",
+   "guided",
+   "af"
+  ]
+ },
+ "31": {
+  "label": "COVID-19: the pandemic’s impact",
+  "papers": 665,
+  "top_words": [
+   "covid",
+   "covid 19",
+   "pandemic",
+   "19",
+   "19 pandemic",
+   "2020",
+   "2019",
+   "coronavirus"
+  ]
+ },
+ "32": {
+  "label": "CT & imaging",
+  "papers": 792,
+  "top_words": [
+   "ct",
+   "tomography",
+   "computed",
+   "imaging",
+   "computed tomography",
+   "diagnosis",
+   "management",
+   "spine"
+  ]
+ },
+ "33": {
+  "label": "OHCA survival",
+  "papers": 717,
+  "top_words": [
+   "arrest",
+   "cardiac arrest",
+   "cardiac",
+   "ohca",
+   "hospital cardiac",
+   "survival",
+   "rosc",
+   "neurological"
+  ]
+ },
+ "34": {
+  "label": "Qualitative studies",
+  "papers": 756,
+  "top_words": [
+   "qualitative",
+   "interviews",
+   "qualitative study",
+   "themes",
+   "experiences",
+   "health",
+   "physicians",
+   "thematic"
+  ]
+ },
+ "35": {
+  "label": "Poisoning, infection & antibiotics",
+  "papers": 727,
+  "top_words": [
+   "poisoning",
+   "antibiotic",
+   "icu",
+   "infection",
+   "antibiotics",
+   "intensive",
+   "intensive care",
+   "bacterial"
+  ]
+ },
+ "36": {
+  "label": "Foreign bodies",
+  "papers": 158,
+  "top_words": [
+   "foreign",
+   "foreign body",
+   "body",
+   "commentary",
+   "commentary commentary",
+   "bodies",
+   "ingestion",
+   "foreign bodies"
+  ]
+ },
+ "37": {
+  "label": "Diabetic ketoacidosis",
+  "papers": 135,
+  "top_words": [
+   "ketoacidosis",
+   "diabetic",
+   "diabetic ketoacidosis",
+   "reply",
+   "dka",
+   "authors reply",
+   "authors",
+   "insulin"
+  ]
+ },
+ "38": {
+  "label": "Mental health, screening & equity",
+  "papers": 551,
+  "top_words": [
+   "mental health",
+   "mental",
+   "screening",
+   "health",
+   "hiv",
+   "emergency departments",
+   "departments",
+   "race"
+  ]
+ },
+ "39": {
+  "label": "Scoping reviews",
+  "papers": 501,
+  "top_words": [
+   "review",
+   "scoping",
+   "scoping review",
+   "studies",
+   "articles",
+   "systematic",
+   "literature",
+   "search"
+  ]
+ },
+ "40": {
+  "label": "Case reports",
+  "papers": 912,
+  "top_words": [
+   "case",
+   "case report",
+   "report",
+   "rare",
+   "year old",
+   "old",
+   "year",
+   "aware"
+  ]
+ },
+ "41": {
+  "label": "Meta-analyses",
+  "papers": 533,
+  "top_words": [
+   "meta",
+   "meta analysis",
+   "systematic review",
+   "systematic",
+   "review meta",
+   "review",
+   "studies",
+   "cochrane"
+  ]
+ },
+ "42": {
+  "label": "Older adults & length of stay",
+  "papers": 664,
+  "top_words": [
+   "older",
+   "older adults",
+   "adults",
+   "stay",
+   "length",
+   "length stay",
+   "frailty",
+   "geriatric"
+  ]
+ },
+ "43": {
+  "label": "Traumatic brain injury",
+  "papers": 525,
+  "top_words": [
+   "traumatic brain",
+   "brain",
+   "brain injury",
+   "traumatic",
+   "injury",
+   "tbi",
+   "head",
+   "intracranial"
+  ]
+ },
+ "44": {
+  "label": "EMS & ambulance transport",
+  "papers": 687,
+  "top_words": [
+   "ems",
+   "emergency medical",
+   "medical services",
+   "services",
+   "prehospital",
+   "transport",
+   "services ems",
+   "ambulance"
+  ]
+ }
+}

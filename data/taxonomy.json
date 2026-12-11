@@ -1,0 +1,340 @@
+{
+ "domains": {
+  "Cardiac arrest & resuscitation": {
+   "text_rule": "cardiac arrest|cardiopulmonary resusc|\\bcpr\\b|\\bohca\\b|\\bihca\\b|defibrillat|\\brosc\\b|return of spontaneous circulation|\\becpr\\b|extracorporeal cardiopulmonary|post-?resuscitation|post-cardiac arrest|bystander",
+   "mesh_rule": "^Heart Arrest|^Out-of-Hospital Cardiac Arrest|^Cardiopulmonary Resuscitation|^Defibrillators"
+  },
+  "Trauma & injury": {
+   "text_rule": "trauma(?!tic stress)|(?<!kidney )(?<!lung )(?<!myocardial )(?<!anoxic brain )(?<!hypoxic brain )(?<!liver )(?<!renal )injur|fracture|haemorrhag(?:e|ic) shock|hemorrhagic shock|\\btbi\\b|concussion|gunshot|firearm|stab wound|burns?\\b|motor vehicle|road traffic|polytrauma|\\bfalls?\\b(?! asleep)",
+   "mesh_rule": "^Wounds and Injuries|^Craniocerebral Trauma|^Brain Injuries, Traumatic|^Fractures|^Accidental Falls|^Burns|^Multiple Trauma|^Firearms|^Accidents, Traffic|^Wounds, Gunshot|^Wounds, Stab|^Athletic Injuries|^Spinal Injuries|^Hip Fractures"
+  },
+  "Sepsis & infectious disease": {
+   "text_rule": "sepsis|septic|bacteremia|bacteraemia|antibiotic|antimicrobial|pneumonia|urinary tract infection|cellulitis|meningitis|\\bhiv\\b|syphilis|infection",
+   "mesh_rule": "^Sepsis|^Shock, Septic|^Bacterial Infections|^Pneumonia|^Anti-Bacterial Agents|^Urinary Tract Infections|^HIV|^Communicable Diseases|^Infections"
+  },
+  "COVID-19 & respiratory viruses": {
+   "text_rule": "covid|sars-cov|coronavirus disease|pandemic|influenza|\\brsv\\b|respiratory syncytial",
+   "mesh_rule": "^COVID-19|^SARS-CoV-2|^Pandemics|^Influenza"
+  },
+  "Cardiovascular emergencies": {
+   "text_rule": "myocardial infarction|acute coronary|\\bstemi\\b|\\bnstemi\\b|occlusion mi|\\bomi\\b|troponin|chest pain|pulmonary embol|atrial fibrillation|syncope|heart failure|aortic dissection|arrhythmi|tachycardia|hypertensi|venous thrombo",
+   "mesh_rule": "^Myocardial Infarction|^Acute Coronary|^ST Elevation|^Chest Pain|^Pulmonary Embolism|^Atrial Fibrillation|^Syncope|^Heart Failure|^Aortic Dissection|^Arrhythmias|^Troponin|^Venous Thrombo|^Hypertension"
+  },
+  "ECG & cardiac diagnostics": {
+   "text_rule": "electrocardiogra|\\becg\\b|\\bekg\\b",
+   "mesh_rule": "^Electrocardiography"
+  },
+  "Stroke & neurology": {
+   "text_rule": "(?<!heat)(?<!heat )(?<!sun)stroke|thrombectomy|thrombolysis|seizure|epilep|status epilepticus|headache|migraine|vertigo|dizziness|intracranial hemorrhage|subarachnoid|transient ischemic",
+   "mesh_rule": "^Stroke|^Ischemic Stroke|^Seizures|^Epilepsy|^Status Epilepticus|^Headache|^Vertigo|^Dizziness|^Intracranial Hemorrhage|^Subarachnoid|^Thrombectomy|^Thrombolytic"
+  },
+  "Toxicology & substance use": {
+   "text_rule": "overdose|opioid use disorder|poisoning|toxicity|intoxicat|naloxone|buprenorphine|alcohol use|alcohol withdrawal|substance use|cannabi|methamphetamine|fentanyl|xylazine|toxicolog|envenom",
+   "mesh_rule": "^Drug Overdose|^Opioid-Related Disorders|^Poisoning|^Substance-Related|^Alcohol|^Naloxone|^Buprenorphine|^Cannabis|^Marijuana|Poisoning$|^Snake Bites"
+  },
+  "Pain, analgesia & sedation": {
+   "text_rule": "analges|pain (?:management|control|relief|treatment|score|scores|scale|medication)|treat(?:ment|ing)? (?:of )?(?:acute )?pain|ketamine|procedural sedation|\\bsedation\\b|nerve block|opioid prescri|opioid-sparing|lidocaine|regional anesthesia",
+   "mesh_rule": "^Analgesi|^Pain Management|^Ketamine|^Conscious Sedation|^Deep Sedation|^Nerve Block|^Anesthesia, Local|^Anesthesia, Conduction|^Analgesics"
+  },
+  "Airway & critical care": {
+   "text_rule": "intubation|airway|laryngoscop|mechanical ventilation|critically ill|critical care|\\bicu\\b|intensive care|vasopressor|non-?invasive ventilation|high-flow|oxygen therapy|respiratory failure|\\bshock\\b|fluid resuscitation",
+   "mesh_rule": "^Intubation|^Airway Management|^Laryngoscop|^Respiration, Artificial|^Critical Illness|^Critical Care|^Intensive Care Units|^Shock|^Vasoconstrictor|^Noninvasive Ventilation|^Oxygen Inhalation|^Respiratory Insufficiency|^Fluid Therapy"
+  },
+  "Point-of-care ultrasound": {
+   "text_rule": "ultrasound|ultrasonograph|\\bpocus\\b|sonograph|echocardiograph",
+   "mesh_rule": "^Ultrasonography|^Point-of-Care|^Echocardiography"
+  },
+  "Diagnostic imaging": {
+   "text_rule": "computed tomography|\\bct\\b|\\bcta\\b|radiograph|x-ray|\\bmri\\b|magnetic resonance|imaging utili|neuroimaging",
+   "mesh_rule": "^Tomography, X-Ray|^Radiography|^Magnetic Resonance Imaging|^Diagnostic Imaging"
+  },
+  "Pediatric EM": {
+   "text_rule": "pediatric|paediatric|child|infant|neonat|adolescen|youth|kids",
+   "mesh_rule": "^Child$|^Child, Preschool|^Infant|^Adolescent$|^Pediatric"
+  },
+  "Geriatric EM": {
+   "text_rule": "older adult|older patient|elderly|geriatric|nursing home|frail|dementia|delirium|aged 65",
+   "mesh_rule": "^Geriatric|^Frail Elderly|^Frailty|^Homes for the Aged|^Nursing Homes|^Dementia|^Delirium"
+  },
+  "Mental health & behavioral": {
+   "text_rule": "psychiatr|mental health|suicid|self-harm|agitation|behavioral health|depressi|anxiety|psychosis",
+   "mesh_rule": "^Mental Disorders|^Suicid|^Self-Injurious|^Psychomotor Agitation|^Depressi|^Anxiety|^Psychotic|^Mental Health|^Emergency Services, Psychiatric"
+  },
+  "Violence & safety": {
+   "text_rule": "intimate partner|domestic violence|violence against|workplace violence|child abuse|maltreatment|elder abuse|human trafficking|sexual assault|patient safety|medical error|diagnostic error|adverse event",
+   "mesh_rule": "^Intimate Partner|^Domestic Violence|^Workplace Violence|^Child Abuse|^Elder Abuse|^Sex Offenses|^Patient Safety|^Medical Errors|^Diagnostic Errors"
+  },
+  "ED operations, crowding & flow": {
+   "text_rule": "crowding|overcrowd|boarding|length of stay|throughput|left without being seen|wait(ing)? time|patient flow|staffing|capacity|frequent (user|visitor)|observation unit|quality improvement|ambulance offload",
+   "mesh_rule": "^Crowding|^Length of Stay|^Patient Admission|^Waiting Lists|^Time-to-Treatment|^Quality Improvement|^Workload|^Clinical Decision Unit"
+  },
+  "Triage & risk prediction": {
+   "text_rule": "triage|early warning|risk score|risk stratif|clinical decision rule|decision instrument|decision tool|\\bnews2?\\b|\\bqsofa\\b|prediction model|predictive model|prognostic|nomogram",
+   "mesh_rule": "^Triage|^Early Warning Score|^Risk Assessment|^Decision Support Techniques|^Clinical Decision Rules|^Prognosis$|^Clinical Decision-Making"
+  },
+  "Prehospital & EMS": {
+   "text_rule": "prehospital|pre-hospital|emergency medical service|\\bems\\b|ambulance|paramedic|dispatch|helicopter|out-of-hospital|emergency medical technician|\\bhems\\b",
+   "mesh_rule": "^Emergency Medical Services|^Ambulances|^Paramedics|^Emergency Medical Technicians|^Emergency Medical Dispatch|^Air Ambulances"
+  },
+  "Disaster, global & environmental": {
+   "text_rule": "disaster|mass casualty|earthquake|flood|\\bwar\\b|armed conflict|humanitarian|global health|low- and middle-income|\\blmic|refugee|heat wave|heat-related|climate|accidental hypotherm|drowning|frostbite|altitude|wilderness|military|combat|avalanche|mountain rescue|heat ?stroke|lightning|diving|decompression",
+   "mesh_rule": "^Disasters|^Mass Casualty|^Earthquakes|^Floods|^Armed Conflicts|^Warfare|^Refugees|^Developing Countries|^Global Health|^Climate Change|^Heat Stress|^Drowning|^Military"
+  },
+  "Education, training & simulation": {
+   "text_rule": "residency|resident physicians?|(?:EM|emergency medicine|medicine|surgery|surgical|pediatric|paediatric|junior) residents?|residents? (?:education|training|wellness|physicians?|performance)|medical education|education(?:al)? (?:intervention|program|curricul)|curricul|simulation|simulated|teaching|learner|trainee|medical students?|competenc|milestone|feedback|\\bmatch\\b|clerkship|fellowship|podcast|bootcamp",
+   "mesh_rule": "^Internship and Residency|^Education, Medical|^Simulation Training|^Clinical Competence|^Students, Medical|^Curriculum|^Teaching|^Manikins"
+  },
+  "Workforce, wellness & careers": {
+   "text_rule": "burnout|wellness|well-being|wellbeing|workforce|faculty|gender (gap|disparit|equity)|women in|career|attrition|physician assistant|nurse practitioner|moral injury|compensation|productivity|advanced practice|scope of practice|retention|turnover|shift work|night shift",
+   "mesh_rule": "^Burnout|^Physicians, Women|^Workforce|^Faculty, Medical|^Career|^Job Satisfaction|^Occupational Stress"
+  },
+  "Equity, social needs & policy": {
+   "text_rule": "disparit|inequit|health equity|racial|racism|race and ethnicity|social determinant|social need|insurance|medicaid|medicare|uninsured|homeless|housing|food insecurity|socioeconomic|deprivation|\\bpolicy|legislation|cost|billing|reimburse|malpractice|interpreter|limited english",
+   "mesh_rule": "^Healthcare Disparities|^Health Inequities|^Racism|^Social Determinants|^Insurance|^Medicaid|^Medicare|^Medically Uninsured|^Ill-Housed|^Homeless|^Socioeconomic|^Health Policy|^Costs and Cost Analysis|^Health Care Costs|^Malpractice|^Racial Groups|^Ethnicity"
+  },
+  "AI, digital health & telemedicine": {
+   "text_rule": "artificial intelligence|machine learning|deep learning|neural network|large language model|generative|chatgpt|gpt-4|\\bllms?\\b|natural language processing|telemedicine|telehealth|virtual care|digital health|electronic health record|clinical decision support|smartphone|wearable",
+   "mesh_rule": "^Artificial Intelligence|^Machine Learning|^Deep Learning|^Natural Language Processing|^Telemedicine|^Electronic Health Records|^Decision Support Systems, Clinical|^Neural Networks"
+  },
+  "Obstetric & gynecologic": {
+   "text_rule": "pregnan|obstetric|ectopic|postpartum|gynecolog|miscarriage|vaginal bleeding|preeclampsia",
+   "mesh_rule": "^Pregnancy|^Pregnancy Complications|^Obstetric|^Postpartum|^Genital Diseases, Female"
+  },
+  "Abdominal, GI & genitourinary": {
+   "text_rule": "appendicitis|abdominal pain|cholecyst|bowel obstruction|gastrointestinal bleed|upper gi bleed|pancreatitis|kidney stone|renal colic|nephrolith|urolith|testicular torsion|hernia|diverticulitis",
+   "mesh_rule": "^Abdominal Pain|^Appendicitis|^Cholecystitis|^Intestinal Obstruction|^Gastrointestinal Hemorrhage|^Pancreatitis|^Kidney Calculi|^Urolithiasis|^Spermatic Cord Torsion|^Diverticulitis"
+  },
+  "Allergy, endocrine & metabolic": {
+   "text_rule": "anaphyla|angioedema|diabetic ketoacidosis|\\bdka\\b|hypoglyc|hyperglyc|hyperkal|hyponatr|electrolyte|adrenal|thyroid|acute kidney injury|rhabdomyolysis",
+   "mesh_rule": "^Anaphylaxis|^Angioedema|^Diabetic Ketoacidosis|^Hypoglycemia|^Hyperkalemia|^Hyponatremia|^Water-Electrolyte|^Acute Kidney Injury|^Rhabdomyolysis|^Thyroid"
+  },
+  "Eye, ENT, dental & skin": {
+   "text_rule": "ocular|\\beyes?\\b|corneal|vision loss|retinal|epistaxis|otitis|dental|odontogenic|peritonsillar|pharyngitis|tonsil|abscess|laceration|wound care|rash|dermat",
+   "mesh_rule": "^Eye Diseases|^Eye Injuries|^Corneal|^Epistaxis|^Otitis|^Tooth|^Stomatognathic|^Peritonsillar|^Pharyngitis|^Abscess|^Lacerations|^Skin Diseases"
+  },
+  "Hematology & oncology": {
+   "text_rule": "anticoagula|sickle cell|anemia|transfusion|cancer|oncolog|malignan|neutropeni|bleeding on|reversal agent",
+   "mesh_rule": "^Anticoagulants|^Anemia, Sickle Cell|^Blood Transfusion|^Neoplasms|^Febrile Neutropenia|^Hemorrhagic Disorders"
+  }
+ },
+ "subtopics": {
+  "Cardiac arrest & resuscitation": {
+   "Out-of-hospital cardiac arrest": "out-of-hospital cardiac arrest|out of hospital cardiac arrest|\\bohca\\b",
+   "In-hospital cardiac arrest": "in-hospital cardiac arrest|in hospital cardiac arrest|\\bihca\\b",
+   "Bystander CPR & public AEDs": "bystander|lay ?(?:person|rescuer|responder)|public access defibrillat|\\baed\\b|automated external defibrillator|dispatcher-assisted|telephone cpr|t-cpr|first responder|community responder|smartphone",
+   "ECPR & mechanical support": "\\becpr\\b|extracorporeal cardiopulmonary|extracorporeal membrane|\\becmo\\b|mechanical cpr|mechanical chest compression|lucas",
+   "Drugs in arrest (adrenaline, amiodarone)": "adrenaline|epinephrine|amiodarone|lidocaine|vasopressin|calcium|bicarbonate",
+   "Airway during CPR": "airway|intubation|supraglottic|i-gel|laryngeal tube|bag-valve|ventilation during",
+   "Post-arrest care & temperature control": "post-?resuscitation care|post-cardiac arrest|targeted temperature|temperature control|therapeutic hypotherm|hypothermia|coronary angiography after|blood pressure target|oxygen target",
+   "Neurological outcome & prognostication": "prognosticat|neuron-specific enolase|\\bnse\\b|neurological outcome|cerebral performance|\\bcpc\\b|survivor|quality of life|long-term outcome|brain injury",
+   "CPR quality & training": "cpr quality|chest compression (?:depth|rate|fraction)|compression quality|manikin|training|course|feedback device|education",
+   "Pediatric & neonatal resuscitation": "pediatric|paediatric|child|infant|neonat|newborn"
+  },
+  "Trauma & injury": {
+   "Traumatic brain injury & concussion": "traumatic brain|\\btbi\\b|head injur|head trauma|concussion|intracranial",
+   "Haemorrhage control & transfusion": "haemorrhag|hemorrhag|transfusion|whole blood|tranexamic|\\btxa\\b|tourniquet|\\breboa\\b|massive transfusion",
+   "Fractures & orthopaedic injury": "fracture|dislocat|orthop|hip fracture|wrist|ankle",
+   "Falls in older adults": "\\bfalls?\\b.{0,40}(?:older|elderly|geriatric)|(?:older|elderly|geriatric).{0,40}\\bfalls?\\b|ground-level fall",
+   "Firearm & penetrating injury": "firearm|gunshot|penetrating|stab|shooting",
+   "Road traffic & e-scooters": "motor vehicle|road traffic|traffic|e-scooter|scooter|bicycl|motorcycl|helmet",
+   "Burns": "\\bburns?\\b|thermal injur",
+   "Trauma systems & triage": "trauma (?:system|center|centre|team|activation|triage|registry)|undertriage|overtriage|field triage",
+   "Spine & cervical imaging": "cervical spine|c-spine|spinal (?:cord|injur|immobili)|nexus|canadian c-spine"
+  },
+  "Sepsis & infectious disease": {
+   "Sepsis recognition & screening": "screening|qsofa|\\bsirs\\b|early warning|recognition|identif|lactate|biomarker|procalcitonin",
+   "Antibiotic timing & stewardship": "antibiotic|antimicrobial|stewardship|time-to-antibiotic|resistance",
+   "Fluids & vasopressors in sepsis": "fluid|crystalloid|vasopressor|norepinephrine|noradrenaline|septic shock",
+   "Pneumonia & respiratory infection": "pneumonia|respiratory (?:tract )?infection|bronchiolitis",
+   "Urinary & skin infections": "urinary tract|\\buti\\b|pyelonephritis|cellulitis|abscess|skin and soft tissue",
+   "Febrile infants & children": "febrile infant|fever.{0,30}(?:infant|child)|(?:infant|child).{0,30}fever|bacteraemia|bacteremia|meningitis",
+   "HIV, STI & hepatitis screening": "\\bhiv\\b|syphilis|chlamydia|gonorr|sexually transmitted|hepatitis"
+  },
+  "COVID-19 & respiratory viruses": {
+   "COVID-19 clinical care": "covid-19 patients|sars-cov-2 infection|covid pneumonia|oxygen|prone|mortality|severity",
+   "Pandemic impact on ED visits": "(?:visits|volume|utili[sz]ation|presentations|attendances).{0,60}(?:pandemic|covid|lockdown)|(?:pandemic|covid|lockdown).{0,60}(?:visits|volume|utili[sz]ation|presentations|attendances)",
+   "Pandemic & cardiac arrest/EMS": "cardiac arrest|ems|ambulance|prehospital|resuscitation",
+   "Staff safety & PPE": "personal protective|\\bppe\\b|aerosol|health ?care workers?|staff|burnout|vaccinat",
+   "Influenza & RSV": "influenza|\\brsv\\b|respiratory syncytial",
+   "Long COVID & post-pandemic": "long covid|post-covid|post-pandemic|after the pandemic"
+  },
+  "Cardiovascular emergencies": {
+   "Chest pain & ACS pathways": "chest pain|acute coronary|myocardial infarction|\\bstemi\\b|\\bnstemi\\b|troponin|heart score|accelerated diagnostic",
+   "Occlusion MI (OMI)": "occlusion myocardial|\\bomi\\b|occlusion mi",
+   "Pulmonary embolism": "pulmonary embol|\\bpe\\b rule|\\bperc\\b|d-dimer|wells score|venous thrombo",
+   "Atrial fibrillation & arrhythmias": "atrial fibrillation|atrial flutter|arrhythmi|tachycardia|bradycardia|cardioversion",
+   "Syncope": "syncope",
+   "Aortic emergencies": "aortic dissection|aortic aneurysm|aortic syndrome",
+   "Heart failure & hypertension": "heart failure|pulmonary oedema|pulmonary edema|hypertensi"
+  },
+  "ECG & cardiac diagnostics": {
+   "STEMI & OMI on ECG": "stemi|occlusion|st-segment|st elevation|ischemi|ischaemi",
+   "AI-ECG": "artificial intelligence|machine learning|deep learning|neural network|\\bai\\b",
+   "Arrhythmia interpretation": "arrhythmi|atrial fibrillation|qt|brugada|wide complex|tachycardia",
+   "Prehospital ECG": "prehospital|ems|paramedic|ambulance"
+  },
+  "Stroke & neurology": {
+   "Acute stroke & thrombectomy": "stroke|thrombectomy|large vessel occlusion|\\blvo\\b|thrombolysis|alteplase|tenecteplase",
+   "Prehospital stroke scales": "prehospital|ems|stroke scale|race scale|mobile stroke",
+   "Intracranial haemorrhage & SAH": "intracranial h[ae]morrh|subarachnoid|\\bsah\\b|anticoagula",
+   "Seizures & status epilepticus": "seizure|status epilepticus|epilep",
+   "Headache": "headache|migraine",
+   "Dizziness & vertigo": "dizz|vertigo|\\bhints\\b"
+  },
+  "Toxicology & substance use": {
+   "Opioid overdose & naloxone": "opioid|naloxone|fentanyl|xylazine|nitazene|heroin",
+   "ED-initiated buprenorphine": "buprenorphine|opioid use disorder|\\boud\\b|medication for opioid",
+   "Alcohol & withdrawal": "alcohol|withdrawal|delirium tremens",
+   "Cannabis & stimulants": "cannabi|marijuana|cannabinoid hyperemesis|methamphetamine|cocaine|stimulant",
+   "Poisoning & antidotes": "poisoning|antidote|toxicity|ingestion|acetaminophen|paracetamol|carbon monoxide|poison control",
+   "Envenomation": "snake|envenom|antivenom|scorpion|spider"
+  },
+  "Pain, analgesia & sedation": {
+   "Ketamine": "ketamine",
+   "Nerve blocks & regional anaesthesia": "nerve block|regional an[a]?esthesia|fascia iliaca|serratus|ultrasound-guided block",
+   "Opioid prescribing & opioid-sparing": "opioid prescri|opioid-sparing|opioid-free|non-opioid",
+   "Procedural sedation": "procedural sedation|sedation|propofol|nitrous oxide",
+   "Pain in children": "child|pediatric|paediatric|infant",
+   "Agitation & chemical restraint": "agitation|droperidol|haloperidol|olanzapine|midazolam|restraint"
+  },
+  "Airway & critical care": {
+   "Intubation & first-pass success": "intubation|first-pass|laryngoscop|bougie|video laryngoscop|rapid sequence|\\brsi\\b",
+   "Oxygen & non-invasive ventilation": "high-flow|nasal cannula|non-?invasive ventilation|\\bniv\\b|cpap|oxygen",
+   "Shock & vasopressors": "shock|vasopressor|norepinephrine|noradrenaline|push-dose",
+   "Mechanical ventilation in the ED": "mechanical ventilation|ventilator|lung-protective",
+   "Critically ill patients & ICU interface": "critically ill|intensive care|\\bicu\\b|resuscitation unit|critical care"
+  },
+  "Point-of-care ultrasound": {
+   "Cardiac & lung POCUS": "lung ultrasound|b-lines|echocardiograph|cardiac ultrasound|ejection fraction|\\bivc\\b|inferior vena cava",
+   "Trauma eFAST": "\\bfast\\b|e-?fast|focused assessment with sonography",
+   "Ultrasound-guided procedures": "ultrasound-guided|vascular access|cannulation|nerve block|peripheral iv",
+   "POCUS in cardiac arrest": "cardiac arrest|resuscitation|\\bcpr\\b",
+   "Training & credentialing": "training|education|credential|competenc|curricul|learner",
+   "Musculoskeletal & soft tissue": "fracture|abscess|soft tissue|musculoskeletal|tendon"
+  },
+  "Diagnostic imaging": {
+   "CT use & appropriateness": "computed tomography|\\bct\\b|imaging utili|appropriate|overuse|low-value",
+   "Head CT decision rules": "head ct|canadian ct head|pecarn|catch|head injury rule",
+   "Radiation & contrast": "radiation|contrast|kidney injury",
+   "MRI in the ED": "\\bmri\\b|magnetic resonance"
+  },
+  "Triage & risk prediction": {
+   "Triage systems (ESI, MTS, CTAS)": "triage|emergency severity index|\\besi\\b|manchester|\\bmts\\b|ctas|ats\\b",
+   "Early warning scores": "early warning|\\bnews2?\\b|\\bmews\\b|qsofa|shock index",
+   "Clinical decision rules": "decision rule|decision instrument|clinical decision|validation of|derivation",
+   "Machine-learning prediction": "machine learning|artificial intelligence|deep learning|prediction model|nomogram",
+   "Mortality & disposition prediction": "mortality|admission|disposition|deterioration|in-hospital death"
+  },
+  "AI, digital health & telemedicine": {
+   "Large language models & ChatGPT": "large language|\\bllms?\\b|chatgpt|gpt-4|generative|gemini|claude",
+   "Machine learning models": "machine learning|deep learning|neural network|random forest|gradient boost|xgboost",
+   "Telemedicine & virtual care": "telemedicine|telehealth|virtual|video consult|remote",
+   "EHR, alerts & decision support": "electronic health record|\\behr\\b|alert|decision support|documentation",
+   "Apps, wearables & dispatch tech": "smartphone|app\\b|wearable|drone|text message"
+  },
+  "Pediatric EM": {
+   "Febrile infants": "febrile infant|fever|bacteremia|bacteraemia|meningitis|\\buti\\b",
+   "Pediatric head trauma (PECARN)": "head (?:trauma|injur)|pecarn|concussion|\\btbi\\b",
+   "Child maltreatment": "abuse|maltreatment|non-accidental|neglect",
+   "Pediatric readiness & EMS": "readiness|prehospital|ems|ambulance|transfer",
+   "Pediatric mental health": "mental health|suicid|psychiatr|behavioral|self-harm|boarding",
+   "Pediatric ingestions & poisoning": "ingestion|poison|button batter|magnet|cannabis",
+   "Pediatric trauma & fractures": "fracture|trauma|injur",
+   "Pediatric sedation & pain": "sedation|analges|ketamine|nitrous|pain (?:management|control|relief|score|scores|scale)",
+   "Pediatric imaging & POCUS": "ultrasound|pocus|imaging|computed tomography|\\bct\\b|radiograph",
+   "Pediatric infections & respiratory": "infection|sepsis|pneumonia|respiratory|bronchiolitis|asthma"
+  },
+  "Geriatric EM": {
+   "Delirium & dementia": "delirium|dementia|cognitive",
+   "Falls & frailty": "\\bfalls?\\b|frail",
+   "Polypharmacy & medication safety": "polypharmacy|medication|prescri|beers",
+   "Nursing homes & transitions": "nursing home|long-term care|residential aged care|transition|discharge",
+   "Geriatric ED models": "geriatric (?:emergency department|ed)|geriatric assessment|\\bgeda\\b|age-friendly",
+   "Goals of care & palliative": "palliative|goals of care|end-of-life|advance care"
+  },
+  "Mental health & behavioral": {
+   "Suicide risk & self-harm": "suicid|self-harm|self harm",
+   "Psychiatric boarding": "boarding|length of stay|psychiatric (?:holds?|admission)",
+   "Agitation management": "agitation|restraint|sedation|violent",
+   "Substance-related psychiatric visits": "substance|alcohol|psychosis|methamphetamine"
+  },
+  "Violence & safety": {
+   "Workplace violence against staff": "workplace violence|violence against|aggression|assault on staff",
+   "Intimate partner & sexual violence": "intimate partner|domestic violence|sexual assault|strangulation|trafficking",
+   "Child & elder abuse": "child abuse|maltreatment|elder abuse|neglect",
+   "Diagnostic error & patient safety": "diagnostic error|missed diagnos|medical error|patient safety|adverse event|malpractice"
+  },
+  "Prehospital & EMS": {
+   "Dispatch & response times": "dispatch|response time|call-taker|emergency call|111|911|112",
+   "Helicopter & critical care transport": "helicopter|\\bhems\\b|air ambulance|critical care transport|retrieval",
+   "Prehospital airway & drugs": "airway|intubation|ketamine|analges|medication|drug",
+   "Ambulance offloading & EMS workload": "offload|ambulance ramping|turnaround|workload|non-conveyance|non-transport|alternative destination",
+   "Paramedic practice & education": "paramedic|emergency medical technician|\\bemt\\b|scope of practice|education|training",
+   "OHCA systems of care": "cardiac arrest|resuscitation|cpr"
+  },
+  "Disaster, global & environmental": {
+   "Mass casualty & disaster response": "mass casualty|disaster|earthquake|flood|terror|bomb|hurricane",
+   "War & conflict medicine": "\\bwar\\b|conflict|military|combat|ukraine|gaza|battlefield",
+   "Global EM & LMICs": "low- and middle-income|\\blmic|africa|global|resource-limited",
+   "Heat & climate": "heat|climate|wildfire",
+   "Wilderness & mountain": "wilderness|mountain|avalanche|altitude|drowning|accidental hypotherm|diving"
+  },
+  "ED operations, crowding & flow": {
+   "Crowding & boarding": "crowding|overcrowd|boarding|access block|exit block",
+   "Length of stay & throughput": "length of stay|throughput|door-to|wait|left without being seen|\\blwbs\\b",
+   "Frequent users & repeat visits": "frequent|high utili|repeat visit|return visit|revisit",
+   "Fast track, observation & new models": "fast track|observation unit|split flow|provider in triage|virtual|hospital at home|urgent care",
+   "Quality improvement": "quality improvement|\\bqi\\b|lean|plan-do-study-act|pdsa"
+  },
+  "Education, training & simulation": {
+   "Simulation-based training": "simulat|manikin|mannequin|virtual reality",
+   "Residency & assessment": "residen|milestone|entrustable|assessment|competenc|feedback|match",
+   "Medical students & clerkships": "medical student|clerkship|undergraduate",
+   "FOAMed, podcasts & digital learning": "podcast|social media|foamed|online|video|twitter|blog",
+   "Procedural skills": "procedur|ultrasound training|airway training|skill"
+  },
+  "Workforce, wellness & careers": {
+   "Burnout & wellbeing": "burnout|well-?being|wellness|moral injury|stress|resilience",
+   "Gender & diversity in EM": "gender|women|female physicians|diversity|underrepresented|race",
+   "Workforce supply & APPs": "workforce|staffing|physician assistant|nurse practitioner|advanced practice|retention|attrition|shortage",
+   "Night shifts & scheduling": "night shift|shift work|schedul|circadian|fatigue|sleep"
+  },
+  "Equity, social needs & policy": {
+   "Racial & ethnic disparities": "racial|race|ethnic|black|hispanic|racism|disparit",
+   "Social needs & homelessness": "homeless|housing|food insecurity|social need|social determinant|deprivation",
+   "Insurance, costs & billing": "insurance|medicaid|medicare|uninsured|cost|billing|payment|reimburse",
+   "Language & interpreters": "language|interpreter|limited english",
+   "Rural access & policy": "rural|access|policy|legislation|law"
+  },
+  "Obstetric & gynecologic": {
+   "Early pregnancy & ectopic": "ectopic|early pregnancy|miscarriage|first trimester",
+   "Pregnancy emergencies": "pregnan|preeclampsia|eclampsia|postpartum|obstetric",
+   "Contraception & reproductive health": "contracept|abortion|reproductive"
+  },
+  "Abdominal, GI & genitourinary": {
+   "Appendicitis": "appendicitis|appendix",
+   "Renal colic & stones": "renal colic|kidney stone|nephrolith|urolith|ureteral",
+   "GI bleeding": "gastrointestinal bleed|upper gi|lower gi|hematemesis|melena",
+   "Biliary & pancreatitis": "cholecyst|biliary|gallstone|pancreatitis",
+   "Testicular & ovarian torsion": "torsion"
+  },
+  "Allergy, endocrine & metabolic": {
+   "Anaphylaxis & angioedema": "anaphyla|angioedema|allerg",
+   "Diabetic emergencies": "ketoacidosis|\\bdka\\b|hypoglyc|hyperglyc|diabet",
+   "Electrolytes (K, Na)": "hyperkal|hypokal|hyponatr|hypernatr|potassium|sodium|electrolyte",
+   "AKI & rhabdomyolysis": "kidney injury|\\baki\\b|rhabdomyolysis"
+  },
+  "Eye, ENT, dental & skin": {
+   "Eye emergencies": "eye|ocular|corneal|vision|retinal|orbital",
+   "ENT emergencies": "epistaxis|peritonsillar|otitis|pharyngitis|tonsil|foreign body",
+   "Dental & facial": "dental|odontogenic|tooth|facial|mandib",
+   "Wounds & skin": "laceration|wound|abscess|rash|skin|cellulitis"
+  },
+  "Hematology & oncology": {
+   "Anticoagulation & reversal": "anticoagula|reversal|andexanet|prothrombin complex|warfarin|doac",
+   "Sickle cell disease": "sickle",
+   "Oncologic emergencies & neutropenia": "cancer|oncolog|neutropeni|malignan|tumou?r",
+   "Transfusion & anaemia": "transfusion|anemia|anaemia"
+  }
+ }
+}
