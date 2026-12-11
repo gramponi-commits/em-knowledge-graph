@@ -159,7 +159,7 @@ window.EM = (function () {
       let i = cur && cur < years[years.length - 1] ? years.indexOf(cur) + 1 : 0;
       play.textContent = '❚❚'; play.setAttribute('aria-label', 'Pause');
       onPick(years[i]);
-      timer = setInterval(() => { i += 1; if (i >= years.length) { stop(); return; } onPick(years[i]); }, 1600);
+      timer = setInterval(() => { i += 1; if (i >= years.length) { stop(); onPick(null); return; } onPick(years[i]); }, 1600);
     }
     play.addEventListener('click', () => (timer ? stop() : start()));
     host.replaceChildren(play, ...btns);

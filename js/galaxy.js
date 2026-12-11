@@ -74,6 +74,14 @@
     const ox = (W - 10000 * s) / 2, oy = padT + (H - padT - padB - maxY * s) / 2;
     bx = new Float32Array(n); by = new Float32Array(n);
     for (let i = 0; i < n; i++) { bx[i] = ox + G.x[i] * s; by[i] = oy + G.y[i] * s; }
+    // papers with near-identical text land on one exact spot: fan them out in a small ring so each can be seen and opened
+    const piles = new Map();
+    for (let i = 0; i < n; i++) { const key = G.x[i] * 10001 + G.y[i]; if (!piles.has(key)) piles.set(key, []); piles.get(key).push(i); }
+    for (const arr of piles.values()) {
+      if (arr.length < 2) continue;
+      const r = (0.35 + 0.12 * arr.length) * s;
+      arr.forEach((i, j) => { const a = 6.2832 * j / arr.length; bx[i] += r * Math.cos(a); by[i] += r * Math.sin(a); });
+    }
     G.labels.forEach((l) => { l.px = ox + l.x * s; l.py = oy + l.y * s; });
     qt = d3.quadtree().x((i) => bx[i]).y((i) => by[i]).addAll(d3.range(n));
     schedule();
@@ -89,7 +97,9 @@
       if (ok) { cnt += 1; if (filtered) activeIdx.push(i); }
     }
     const hint = document.getElementById('gx-hint');
-    hint.textContent = filtered ? `${fmt(cnt)} of ${fmt(n)} papers lit` : `${fmt(n)} papers. Close together = similar words; bigger = more cited for its year. Scroll to zoom, click to open.`;
+    if (filtered) hint.replaceChildren(`${fmt(cnt)} of ${fmt(n)} papers lit; the rest are faded. `,
+      el('button', { class: 'link', type: 'button', onclick: () => EM.go('galaxy', null, null, { p: cur.p }, true) }, 'Show all papers'));
+    else hint.textContent = `${fmt(n)} papers. Close together = similar words; bigger = more cited for its year. Scroll to zoom, click to open.`;
     document.getElementById('gx-year').textContent = cur.y || '';
     schedule();
   }
@@ -101,7 +111,7 @@
     if (!loaded) return;
     const k = T.k, tx = T.x, ty = T.y, base = Math.max(0.85, Math.min(4.5, 1.1 * Math.sqrt(k)));
     if (filtered) {
-      ctx.fillStyle = 'rgba(110,108,100,0.16)'; ctx.beginPath();
+      ctx.fillStyle = 'rgba(110,108,100,0.26)'; ctx.beginPath();
       const s = Math.max(1.2, base);
       for (let i = 0; i < n; i++) {
         if (active[i]) continue;
@@ -113,7 +123,7 @@
     }
     ctx.globalAlpha = filtered ? 0.92 : (k < 2 ? 0.62 : 0.8);
     for (const [p, arr] of buckets) {
-      ctx.fillStyle = p < 0 ? '#a9a7a0' : colors[p]; ctx.beginPath();
+      ctx.fillStyle = p < 0 ? '#8f8d86' : colors[p]; ctx.beginPath();
       for (let a = 0; a < arr.length; a++) {
         const i = arr[a]; if (!active[i]) continue;
         const X = tx + k * bx[i], Y = ty + k * by[i];
@@ -165,11 +175,23 @@
   }
 
   function nearest(mx, my) {
-    const px = (mx - T.x) / T.k, py = (my - T.y) / T.k, lim = 9 / T.k;
-    if (!filtered) { const i = qt.find(px, py, lim); return i === undefined ? -1 : i; }
-    let best = -1, bd = lim * lim;
-    for (const i of activeIdx) { const dx = bx[i] - px, dy = by[i] - py, d = dx * dx + dy * dy; if (d < bd) { bd = d; best = i; } }
-    return best;
+    const k = T.k, px = (mx - T.x) / k, py = (my - T.y) / k, grow = filtered ? 1.25 : 1;
+    const base = Math.max(0.85, Math.min(4.5, 1.1 * Math.sqrt(k)));
+    const reach = (i) => Math.max(9, base * rad[i] * grow + 3) / k, near = 9 / k, far = Math.max(9, base * 3.4 * grow + 3) / k;
+    let best = -1, bd = Infinity, dim = -1, dd = Infinity;
+    qt.visit((node, x0, y0, x1, y1) => {
+      if (x0 > px + far || x1 < px - far || y0 > py + far || y1 < py - far) return true;
+      if (!node.length) {
+        let q = node;
+        do {
+          const i = q.data, dx = bx[i] - px, dy = by[i] - py, d = Math.sqrt(dx * dx + dy * dy);
+          if (active[i]) { if (d <= reach(i) && d < bd) { bd = d; best = i; } }
+          else if (d <= near && d < dd) { dd = d; dim = i; }
+        } while ((q = q.next));
+      }
+      return false;
+    });
+    return best >= 0 ? best : dim;
   }
   function onMove(ev) {
     if (!loaded) return;

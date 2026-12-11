@@ -54,6 +54,7 @@ h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .07em; margin: 
 .toggle button { background: none; border: 0; padding: 6px 10px; cursor: pointer; color: var(--muted); font-size: 14px; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .toggle button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 .hint { position: absolute; left: 22px; bottom: 16px; margin: 0; max-width: 330px; font-size: 13px; color: var(--muted); pointer-events: none; z-index: 1; }
+.hint button { pointer-events: auto; font-size: 13px; }
 .bigyear { position: absolute; left: 20px; bottom: 26px; font-family: var(--serif); font-size: clamp(72px, 13vw, 150px); line-height: 1; color: rgba(29,29,27,.07); pointer-events: none; font-variant-numeric: tabular-nums; }
 .timebar { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 2; display: flex; align-items: center; gap: 2px; padding: 5px 8px 5px 5px; border-radius: 99px; background: rgba(250,249,246,.9); box-shadow: 0 0 0 1px rgba(0,0,0,.06); }
 .timebar .play { width: 30px; height: 30px; border-radius: 50%; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; font-size: 11px; margin-right: 4px; display: grid; place-items: center; padding: 0 0 0 1px; }
